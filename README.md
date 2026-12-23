@@ -1,0 +1,15 @@
+# Hi, I'm Jeton
+
+Data Science & Computer Engineering student in Tirana, Albania, with a background in programming and graphic design.
+
+### Things I've made
+- **[Fillo](https://jetonxara.github.io/projects/fillo/)**: a programming language in Albanian that works like Python, for complete beginners
+- **[Timon](https://jetonxara.github.io/projects/timon/)**: a neural network that teaches itself to drive in 3D
+- **Concept websites:** [clothing shop](https://jetonxara.github.io/projects/clothing-shop/), [cocktail bar](https://jetonxara.github.io/projects/bar/), [law firm](https://jetonxara.github.io/projects/law-firm/) and [beauty studio](https://jetonxara.github.io/projects/beauty-studio/)
+
+See everything at **[jetonxara.github.io](https://jetonxara.github.io)**. I build with the help of AI tools.
+
+### What I work with
+JavaScript, HTML, CSS, Python, Java, SQL, Figma, Adobe
+
+jetonxara@gmail.com
