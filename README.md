@@ -4,7 +4,6 @@ Data Science & Computer Engineering student in Tirana, Albania, with a backgroun
 
 ### Things I've made
 - **[Porta](https://jetonxara.github.io/projects/porta/)**: a computer built from 10,328 NAND gates, with its own operating system in Albanian
-- **[Metropolis V2](https://jetonxara.github.io/projects/metropolis-v2/)**: Tirana in the light of any hour, with a sun you can pull across the sky
 - **[Metropolis](https://jetonxara.github.io/projects/metropolis/)**: Tirana in 3D with live weather and simulated traffic, and you can drive through it
 - **[PlateCraft](https://jetonxara.github.io/projects/platecraft/)**: a restaurant app where guests build their own dish, with a live kitchen and stock that runs itself
 - **[Fillo](https://jetonxara.github.io/projects/fillo/)**: a programming language in Albanian that works like Python, for complete beginners
